@@ -1,0 +1,16 @@
+html, body {
+  height: auto !important;
+  overflow-y: auto !important;
+}
+
+/* Fix Shopify admin wrapper */
+#app,
+#app > div,
+#app-wrapper,
+.shopify-app-layout,
+.Polaris-Frame,
+.Polaris-Page {
+  height: auto !important;
+  min-height: auto !important;
+  overflow-y: auto !important;
+}

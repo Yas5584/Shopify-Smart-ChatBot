@@ -1,0 +1,237 @@
+/* Main container */
+.chatbot-widget {
+  position: fixed;
+  bottom: 24px;
+  right: 400px;
+  z-index: 99999;
+  pointer-events: none;
+}
+
+.chatbot-widget.open {
+  pointer-events: auto;
+}
+
+/* Chat Card */
+.chatbot-card {
+  width: 420px;
+  max-width: calc(100vw - 50px);
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  border: 1px solid #ececec;
+  overflow: hidden;
+  pointer-events: auto;
+}
+
+/* Header */
+.chatbot-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+  background: #fafafa;
+  border-bottom: 1px solid #eee;
+}
+
+.chatbot-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.chatbot-logo {
+  font-size: 26px;
+  width: 36px;
+  height: 36px;
+  background: #eef2ff;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.chatbot-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #222;
+}
+
+.chatbot-close {
+  background: none;
+  border: 0;
+  font-size: 20px;
+  cursor: pointer;
+  color: #555;
+}
+
+/* Body */
+.chatbot-body {
+  padding: 18px;
+}
+
+/* Welcome Text */
+.chatbot-intro {
+  background: #f5f7ff;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #e1e6ff;
+  font-size: 15px;
+  color: #444;
+  margin-bottom: 14px;
+}
+
+/* Options */
+.chatbot-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.chatbot-option-btn {
+  background: #4f46e5;
+  color: #fff;
+  padding: 12px;
+  border-radius: 10px;
+  text-align: left;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.chatbot-option-btn:hover {
+  background: #4338ca;
+}
+
+/* Chat Box */
+/* Chat Box (Scrollable) */
+.chatbot-chat-box {
+  background: #fafafa;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 14px;
+  height: 240px;  /* increased height */
+  overflow-y: auto;
+  margin-bottom: 14px;
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+.chatbot-chat-box::-webkit-scrollbar {
+  width: 8px;
+}
+
+.chatbot-chat-box::-webkit-scrollbar-track {
+  background: transparent;
+  border-radius: 10px;
+}
+
+.chatbot-chat-box::-webkit-scrollbar-thumb {
+  background: #b5b5b5;
+  border-radius: 10px;
+}
+
+.chatbot-chat-box::-webkit-scrollbar-thumb:hover {
+  background: #9a9a9a;
+}
+
+/* For Firefox */
+.chatbot-chat-box {
+  scrollbar-width: thin;
+  scrollbar-color: #b5b5b5 transparent;
+}
+
+
+/* Input Area */
+.chatbot-input-area {
+  display: flex;
+  gap: 8px;
+}
+
+.chatbot-input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+}
+
+.chatbot-send {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* Floating Button */
+.chatbot-floating-btn {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 60px;
+  height: 60px;
+  border-radius: 999px;
+  background: #4f46e5;
+  color: white;
+  font-size: 26px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 15px 35px rgba(79, 70, 229, 0.3);
+  z-index: 999999;
+}
+
+@media (max-width: 520px) {
+  .chatbot-card {
+    width: 92vw;
+  }
+}
+
+custom-scrollbar {
+width: 300px;
+height: 200px;
+overflow-y: scroll;
+scrollbar-width: thin; /* Firefox */
+scrollbar-color: #888 #f1f1f1;
+}
+
+custom-scrollbar::-webkit-scrollbar {
+width: 8px;
+}
+
+custom-scrollbar::-webkit-scrollbar-thumb {
+background: #888;
+border-radius: 10px;
+}
+
+custom-scrollbar::-webkit-scrollbar-track {
+background: #f1f1f1;
+}
+
+.chatbot-msg {
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  max-width: 85%;
+  word-wrap: break-word;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.chatbot-msg.bot {
+  background: #e8f0fe;
+  color: #1f2937;
+  border-left: 3px solid #4f46e5;
+  margin-right: auto;
+}
+
+.chatbot-msg.user {
+  background: #4f46e5;
+  color: white;
+  margin-left: auto;
+  text-align: right;
+}

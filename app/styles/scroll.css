@@ -1,0 +1,11 @@
+html, body {
+  height: auto !important;
+  min-height: 100% !important;
+  overflow-y: auto !important;
+}
+
+/* Fix Polaris container */
+.Polaris-Frame__Content {
+  height: auto !important;
+  overflow: visible !important;
+}
